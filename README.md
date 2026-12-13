@@ -37,3 +37,46 @@
 
 ```text
 .dlmod [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/)<имя_файла>.py
+```
+Пример:
+```text
+.dlm [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py)
+```
+
+---
+
+## 🇬🇧 English version
+
+Public repository with my collection of **Telegram userbot modules** and **plugins for exteraGram / AyuGram**.  
+Updates, releases, and more plugins are posted in **[@phazmalistPlugins](https://t.me/phazmalistPlugins)**.
+
+### 📦 Modules
+
+| Module | Description | Install |
+| :--- | :--- | :--- |
+| **`ID.py`** | Get user/chat ID and basic info | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/ID.py) |
+| **`MuteLS.py`** | Message management and mute for private chats | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/MuteLS.py) |
+| **`RPmodule.py`** | RP commands with emoji support | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/RPmodule.py) |
+| **`TimeInNick.py`** | Dynamic current time in your Telegram nickname | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/TimeInNick.py) |
+| **`rinfo.py`** | **RichInfo** — userbot stats, system info & ping | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py) |
+
+### ⚡ Installation
+
+Copy the **Raw link** of the module you need and load it with your userbot:
+
+```text
+.dlmod [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/)<filename>.py
+```
+Example:
+```text
+.dlm [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py)
+```
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-phazmalist-1C1B1F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phazmalist)
+[![Telegram Channel](https://img.shields.io/badge/Plugins_Channel-t.me/phazmalistPlugins-0061A4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/phazmalistPlugins)
+
+</div>
