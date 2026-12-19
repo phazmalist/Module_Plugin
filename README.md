@@ -72,6 +72,7 @@ Copy the **Raw link** of the module you need and load it with your userbot:
 Example:
 ```text
 .dlm https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py
+```
 
 ---
 
