@@ -67,12 +67,11 @@ Updates, releases, and more plugins are posted in **[@phazmalistPlugins](https:/
 Copy the **Raw link** of the module you need and load it with your userbot:
 
 ```text
-.dlmod [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/)<filename>.py
+.dlmod https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/
 ```
 Example:
 ```text
-.dlm [https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py)
-```
+.dlm https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py
 
 ---
 
