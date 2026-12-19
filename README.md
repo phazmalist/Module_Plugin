@@ -30,6 +30,7 @@
 | **`RPmodule.py`** | RP-команды с поддержкой кастомных эмодзи | [Raw ссылка](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/RPmodule.py) |
 | **`TimeInNick.py`** | Автоматическое отображение времени в нике | [Raw ссылка](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/TimeInNick.py) |
 | **`rinfo.py`** | **RichInfo** — статистика юзербота, системы и пинг | [Raw ссылка](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py) |
+| **`faceit_viewer.py`** | FACEIT CS2: профиль, статистика игроков, лайв-матчи и трансляция статуса | [Raw ссылка](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/faceit_viewer.py) |
 
 ### ⚡ Как установить
 
@@ -59,6 +60,7 @@ Updates, releases, and more plugins are posted in **[@phazmalistPlugins](https:/
 | **`RPmodule.py`** | RP commands with emoji support | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/RPmodule.py) |
 | **`TimeInNick.py`** | Dynamic current time in your Telegram nickname | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/TimeInNick.py) |
 | **`rinfo.py`** | **RichInfo** — userbot stats, system info & ping | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/rinfo.py) |
+| **`faceit_viewer.py`** | FACEIT CS2 profiles, player stats, live matches, and status broadcasts | [Raw link](https://raw.githubusercontent.com/phazmalist/Module_Plugin/main/faceit_viewer.py) |
 
 ### ⚡ Installation
 
